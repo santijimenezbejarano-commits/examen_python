@@ -1,0 +1,32 @@
+[
+    {
+        "estudiante": "Santiago Jimenez",
+        "instructor": "Duvan",
+        "fecha": "2026-07-30",
+        "calificacion": 95.0
+    },
+    {
+        "estudiante": "Sofia",
+        "instructor": "Duvan Sanabria",
+        "fecha": "2026-07-30",
+        "calificacion": 78.0
+    },
+    {
+        "estudiante": "Jasmin Agudelo",
+        "instructor": "Duvan Sanabria",
+        "fecha": "2026-07-30",
+        "calificacion": 90.0
+    },
+    {
+        "estudiante": "324",
+        "instructor": "J4",
+        "fecha": "2026 del añomilseisiento",
+        "calificacion": 23.0
+    },
+    {
+        "estudiante": "Larryshito",
+        "instructor": "Psad",
+        "fecha": "2020-05-23",
+        "calificacion": 40.0
+    }
+]
